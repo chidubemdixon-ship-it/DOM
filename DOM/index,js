@@ -1,0 +1,55 @@
+// find an element
+// change an element
+// listen for events
+// create an elemnt 
+
+// tells webpage to wait until the html page is fully loaded before running js
+document.addEventListener('DOMContentLoaded', () => {
+  // change year using getelementbyid
+  const yearSpan = document.getElementById('current-year');
+    yearSpan.textContent = new Date().getFullYear();
+  // listen for click event at the button below
+  const backToTopBtn = document.getElementById('backToTopBtn')
+    backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+  const navbar = document.querySelector('.navbar');
+
+  window.addEventListener('scroll', () => {
+    // give the navbar a shadow when we scroll down
+    navbar.classList.toggle('shadow', window.scrollY > 50);
+
+    // reveal the back to the top menu after 400 px
+    backToTopBtn.classList.toggle('show', window.scrollY > 400);
+  })
+  // find many elements and filter the menu
+  const chips = document.querySelectorAll(".category-chip");
+  const menuColumns = document.querySelectorAll('.menu-col');
+
+ chips.forEach(chip => {
+        chip.addEventListener('click', () => {
+
+            // 1. Highlight only the clicked chip
+            chips.forEach(c => c.classList.remove('active'));
+            chip.classList.add('active');
+
+            // 2. Which category was clicked? e.g. "all" or "seafood"
+            const category = chip.getAttribute('data-filter');
+
+            // 3. Show or hide each menu column
+            menuColumns.forEach(col => {
+                const tags = col.getAttribute('data-category');
+
+                if (category === 'all' || tags.includes(category)) {
+                    col.style.display = 'block';   // show it
+                } else {
+                    col.style.display = 'none';    // hide it
+                }
+            });
+        });
+    });
+
+
+    
+})

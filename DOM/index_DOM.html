@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation - Learning Lab</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-family: 'EB Garamond', serif;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+        
+        .task {
+            background: #f8f9fa;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .task h2 {
+            color: #333;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .task p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        button {
+            background-color: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-right: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #764ba2;
+        }
+        
+        button:active {
+            transform: scale(0.98);
+        }
+        
+        .output-area {
+            background: white;
+            border: 2px solid #e0e0e0;
+            padding: 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            min-height: 40px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .output-area.active {
+            background: #e8f5e9;
+            border-color: #4caf50;
+        }
+        
+        #welcome-text {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        ol {
+            margin-left: 20px;
+            color: #333;
+            line-height: 1.8;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="welcome-text">My Favourite Things</h1>
+        <p class="subtitle">A simple DOM manipulation learning lab</p>
+        
+        <ol>
+            <li>Reading</li>
+            <li>Programming</li>
+            <li>Teaching</li>
+            <li>Solving Problems</li>
+        </ol>
+        
+        <p>I love Cake, It has a nice texture and it's very delicious</p>
+        
+        <div class="task">
+            <h2>DOM Manipulation Practice</h2>
+            <p>Click the buttons below to learn how DOM manipulation works</p>
+            
+            <button id="action-btn" onclick="changeHeading()">Click Me - Change Heading</button>
+            <button id="reset-btn" onclick="resetContent()">Reset Button</button>
+            
+            <div class="output-area" id="output">
+                Output will appear here
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simple DOM manipulation functions for learning
+        function changeHeading() {
+            const heading = document.getElementById('welcome-text');
+            heading.textContent = 'DOM Manipulation in Action!';
+            document.getElementById('output').textContent = 'Heading changed!';
+            document.getElementById('output').classList.add('active');
+        }
+        
+        function resetContent() {
+            const heading = document.getElementById('welcome-text');
+            heading.textContent = 'My Favourite Things';
+            document.getElementById('output').textContent = 'Content reset!';
+        }
+    </script>
+</body>
+</html>

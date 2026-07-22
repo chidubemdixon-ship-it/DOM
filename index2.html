@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Reserve | Exquisite Flavors, Timeless Heritage</title>
+
+    <!-- Bootstrap 5.3.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Fonts: EB Garamond (serif) + Be Vietnam Pro (sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Our own styles -->
+    <link href="./Styles.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- =========================================================
+         HEADER / NAVIGATION
+         ========================================================= -->
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid max-width-container px-lg-5">
+
+                <!-- Logo -->
+                <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                    <i class="bi bi-cup-hot-fill text-mahogany fs-3"></i>
+                    <h1 class="font-serif">The Reserve</h1>
+                </a>
+
+                <!-- Mobile menu toggle -->
+                <button class="navbar-toggler border-0" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#navContent"
+                        aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="bi bi-list fs-1 text-dark"></i>
+                </button>
+
+                <!-- Navigation links -->
+                <div class="collapse navbar-collapse justify-content-end" id="navContent">
+                    <ul class="navbar-nav align-items-md-center mt-3 mt-md-0 text-center text-md-start">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        <li class="nav-item ms-md-3 mt-3 mt-md-0">
+                            <button class="btn btn-mahogany w-100" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                                Book Now
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- =====================================================
+             HERO SECTION
+             ===================================================== -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUzaxiQRPV2N5u5w5cwcfOkzMV_8st_9qRsMaQUOuocmGy-PmwBtoHDVZCTLhKM3_FTfIhQa18mhUV7PQFzQC8GGzUtwq7KhxcZYSSmYCLNSbXvRP16k4q2GwdcxcFITWrQuOYcKxrvpaTT9mMiTV1x0l-Rs3e_Inf7CaiZkh8pBLWJgIdGGICPNJPvc9D49RuCqHOeDS6zCHNz0rxDfvJvwt5NN18K-gv9enwnx02dhd2xiKlxlCC5OxGnHVMcF9B2ORq2y232Qo" alt="Seared fine food at The Reserve">
+                <div class="scrim-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <span class="label-caps d-block mb-3 animate-fade-in">Established 1984</span>
+                <h2 class="animate-fade-in">Exquisite Flavors, Timeless Heritage</h2>
+                <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center align-items-center animate-fade-in">
+                    <button class="btn btn-mahogany px-5 py-3" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                        Book a Table
+                    </button>
+                    <a href="#menu" class="btn btn-outline-custom text-white border-white px-5 py-3 text-decoration-none">
+                        Explore Menu
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             MENU SECTION
+             ===================================================== -->
+        <section id="menu" class="py-5 section-spaced">
+            <div class="container py-4">
+
+                <!-- Heading -->
+                <div class="text-center mb-5 section-header">
+                    <span class="label-caps text-mahogany">Signature Experience</span>
+                    <h3 class="mt-2 mb-3">The Seasonal Curation</h3>
+                    <div class="divider-line"></div>
+                </div>
+
+                <!-- ✅ WEEK 3 (JS lesson): filter buttons — now live!
+                     Each button carries a data-filter value that
+                     js/script.js reads to show/hide the menu columns. -->
+                <div class="d-flex justify-content-center flex-wrap gap-2 mb-5">
+                    <button class="category-chip active" data-filter="all">All Curation</button>
+                    <button class="category-chip" data-filter="signature">Chef's Signature</button>
+                    <button class="category-chip" data-filter="seafood">Deep Sea</button>
+                    <button class="category-chip" data-filter="mains">Heritage Mains</button>
+                    <button class="category-chip" data-filter="vegetarian">Botanical Choices</button>
+                </div>
+
+                <!-- =========================================================
+                     🎓 STUDENT TASK 1 — SEASONAL CURATION GRID  (Bootstrap)
+                     Build the menu as a responsive Bootstrap grid. ONE finished
+                     card is given below as your model. Dish data + image links
+                     are in STUDENT-TASKS.md. Match the screenshot on the board.
+                     Work through the tiers in order — do as many as you can.
+
+                       🟢 GUIDED  — Copy the EXAMPLE card to add 2 more dishes
+                          (Truffle Risotto, Filet Mignon) so the row shows 3
+                          cards side-by-side on a laptop.
+                            • "col-12 col-md-4"  = full width on phones,
+                              one-third width on medium screens and up.
+                            • "g-4" on the row   = the gap between cards.
+
+                       🟡 BUILD   — No copying. Rebuild a card's column from
+                          memory, then check it against the example. Be ready to
+                          say WHY the wrapper needs "row g-4" and each card needs
+                          a "col-*". Try changing "col-md-4" to "col-md-6" — what
+                          happens, and why?
+
+                       🔴 RESEARCH — Add the 2 extra dishes (Lavender Duck,
+                          Botanical Tart). Then look up the Bootstrap "ratio"
+                          helper OR the Bootstrap "card" component and write 2
+                          lines comparing it to our custom .menu-card.
+                     ========================================================= -->
+                <div class="row g-4" id="menu-container">
+
+                    <!-- ⭐ EXAMPLE CARD — this is your model. Copy this whole
+                         <div class="col..."> block for each new dish and just
+                         swap the image, title, price and description.
+
+                         ✅ WEEK 3 (JS lesson): the data-* attributes below hold
+                         the dish info. JavaScript reads them (card.dataset.title)
+                         to fill the popup, and data-category is used by the
+                         filter buttons. -->
+                    <div class="col-12 col-md-4 menu-col" data-category="seafood">
+                        <div class="menu-card"
+                             data-bs-toggle="modal" data-bs-target="#itemModal"
+                             data-title="Pan-Seared Scallops"
+                             data-price="$28"
+                             data-short="Succulent scallops with pea puree"
+                             data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuA-LDzOWMYdkfTuG-FBvALrrbH2OsjLXc4ykbac5EIs8G7E0ulGl7y0M2Yuysm_zr2OnTvT8RVf00h_vdRNhm66L_UMNfnoGCh0hou16V63vmPCSLT9nkR8IDUhi9yMyCYMxHoHGRU0-6Q1lLOGHE7r20Cjf4fiS_8NP6SHCibYij_kDcVwJCyJ0WvZRu_BcFg0CWcS7Y7g1bVrp9kUBRNLl0KEsdXj2bGHlAviUvlyHSgFersBPpiYk-dHt8MnwskWv1yyB5yYTPQ"
+                             data-long="Premium wild-caught Atlantic scallops hand-seared over maximum heat to yield a golden crust, situated over a delicate sweet pea and micro-herb reduction.">
+                            <div class="menu-img-container">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-LDzOWMYdkfTuG-FBvALrrbH2OsjLXc4ykbac5EIs8G7E0ulGl7y0M2Yuysm_zr2OnTvT8RVf00h_vdRNhm66L_UMNfnoGCh0hou16V63vmPCSLT9nkR8IDUhi9yMyCYMxHoHGRU0-6Q1lLOGHE7r20Cjf4fiS_8NP6SHCibYij_kDcVwJCyJ0WvZRu_BcFg0CWcS7Y7g1bVrp9kUBRNLl0KEsdXj2bGHlAviUvlyHSgFersBPpiYk-dHt8MnwskWv1yyB5yYTPQ" alt="Pan-Seared Scallops">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="menu-title">Pan-Seared Scallops</h4>
+                                <span class="menu-price">$28</span>
+                            </div>
+                            <p class="menu-desc">Succulent scallops with pea puree</p>
+                        </div>
+                    </div>
+
+                    <!-- 🟢 TODO: add the "Truffle Risotto" card here -->
+                    <div class="col-12 col-md-4 menu-col" data-category="signature">
+                        <div class="menu-card"
+                             data-bs-toggle="modal" data-bs-target="#itemModal"
+                             data-title="Truffle Risotto"
+                             data-price="$34"
+                             data-short="Creamy arborio rice with black truffle"
+                             data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuCsjojyPVVXXDxz3_OAlPxDqq0WSTMkHPQovyIs7dk4TZOdxvq5OlfAFoLffWL9WmJpfCdl6ZwgOJosjYi_VH7hF8WG3gZ5GVvsZFD1pE9imMZzvAuq7nqwcUqG26Tr60dryVUKvV_Kjg_gbzoOhMkNVyKWvxL42CuuhOgbDjd1BPMHfvb0sFAqAbwu4Bz88vYalkPhEaFvbYTPrYlOkbfZ2oLCSWlrS-z09cVnfRtA4sSV51W7ut5smqJ0qSkRl9dGVPvDfHUwYb0"
+                             data-long="Slow-cooked Italian Arborio rice bound with 24-month aged Parmigiano-Reggiano and cold-pressed olive oil, finished with thick shavings of seasonal whole black truffle.">
+                            <div class="menu-img-container">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsjojyPVVXXDxz3_OAlPxDqq0WSTMkHPQovyIs7dk4TZOdxvq5OlfAFoLffWL9WmJpfCdl6ZwgOJosjYi_VH7hF8WG3gZ5GVvsZFD1pE9imMZzvAuq7nqwcUqG26Tr60dryVUKvV_Kjg_gbzoOhMkNVyKWvxL42CuuhOgbDjd1BPMHfvb0sFAqAbwu4Bz88vYalkPhEaFvbYTPrYlOkbfZ2oLCSWlrS-z09cVnfRtA4sSV51W7ut5smqJ0qSkRl9dGVPvDfHUwYb0" alt="Truffle Risotto">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="menu-title">Truffle Risotto</h4>
+                                <span class="menu-price">$34</span>
+                            </div>
+                            <p class="menu-desc">Creamy arborio rice with black truffle</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 menu-col" data-category="mains">
+                        <div class="menu-card"
+                             data-bs-toggle="modal" data-bs-target="#itemModal"
+                             data-title="Filet Mignon"
+                             data-price="$42"
+                             data-short="Grass-fed beef with rosemary butter"
+                             data-img="https://lh3.googleusercontent.com/aida-public/AB6AXuBI7_AOZmmnZIewpy1NgZxRmDnVudMDzpsMStL2IpYADVH9Ik8GjFDbLPYoSjXe_PZi6koctbyC3Wy0acY3NvAf8iUdpSR15XV8902deiFfB3FbOSrQVhFh97PkjDEWyj3Q9wqt1Pb4lpwKprpLfjF_SNEhybVfzLK8LnZEJ8IKV2rocxg5I6zL2Ula1BHm8zG02Q2Nn6461DY44NUM6FNJlDK4DZGXz9jVzm9MOpZjNRxg0rcGi5qVgeIyjP0HVc9-DWOjEXbgIlg"
+                             data-long="A center-cut Grass-Fed tenderloin grilled carefully to medium-rare over oak wood, resting under a melting crown of rosemary compound butter and served with salt-baked root stems.">
+                            <div class="menu-img-container">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI7_AOZmmnZIewpy1NgZxRmDnVudMDzpsMStL2IpYADVH9Ik8GjFDbLPYoSjXe_PZi6koctbyC3Wy0acY3NvAf8iUdpSR15XV8902deiFfB3FbOSrQVhFh97PkjDEWyj3Q9wqt1Pb4lpwKprpLfjF_SNEhybVfzLK8LnZEJ8IKV2rocxg5I6zL2Ula1BHm8zG02Q2Nn6461DY44NUM6FNJlDK4DZGXz9jVzm9MOpZjNRxg0rcGi5qVgeIyjP0HVc9-DWOjEXbgIlg" alt="Filet Mignon">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="menu-title">Filet Mignon</h4>
+                                <span class="menu-price">$42</span>
+                            </div>
+                            <p class="menu-desc">Grass-fed beef with rosemary butter</p>
+                        </div>
+                    </div>
+
+                    <!-- Lavender Glazed Duck -->
+                    <div class="col-12 col-md-4 menu-col" data-category="signature">
+                        <div class="menu-card"
+                             data-bs-toggle="modal" data-bs-target="#itemModal"
+                             data-title="Lavender Glazed Duck"
+                             data-price="$38"
+                             data-short="Pan-roasted duck with lavender glaze"
+                             data-img="Images/First dish.jpg"
+                             data-long="Succulent Pekin duck breast pan-roasted until skin is crispy, glazed with house-made lavender and cherry gastrique, served with roasted root vegetables and microgreens.">
+                            <div class="menu-img-container">
+                                <img src="Images/First dish.jpg" alt="Lavender Glazed Duck">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="menu-title">Lavender Glazed Duck</h4>
+                                <span class="menu-price">$38</span>
+                            </div>
+                            <p class="menu-desc">Pan-roasted duck with lavender glaze</p>
+                        </div>
+                    </div>
+
+                    <!-- Botanical Garden Tart -->
+                    <div class="col-12 col-md-4 menu-col" data-category="vegetarian">
+                        <div class="menu-card"
+                             data-bs-toggle="modal" data-bs-target="#itemModal"
+                             data-title="Botanical Garden Tart"
+                             data-price="$14"
+                             data-short="Seasonal vegetables in crispy pastry shell"
+                             data-img="Images/charcoal-grilled-spicy.jpg"
+                             data-long="A showcase of the season's finest vegetables arranged atop a hand-rolled butter pastry, finished with fresh herbs, edible flowers, and a drizzle of basil oil.">
+                            <div class="menu-img-container">
+                                <img src="Images/charcoal-grilled-spicy.jpg" alt="Botanical Garden Tart">
+                            </div>
+                            <div class="d-flex justify-content-between align-items-baseline mb-1">
+                                <h4 class="menu-title">Botanical Garden Tart</h4>
+                                <span class="menu-price">$14</span>
+                            </div>
+                            <p class="menu-desc">Seasonal vegetables in crispy pastry shell</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 🔜 WEEK 3: the "View Full Dinner Menu" toggle needs JavaScript.
+                     For now we simply show every dish above. Un-comment in the JS lesson.
+                <div class="text-center mt-5">
+                    <button id="toggle-full-menu" class="btn btn-link text-decoration-none label-caps link-dark border-bottom border-dark pb-1">
+                        View Full Dinner Menu
+                    </button>
+                </div>
+                -->
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             ABOUT SECTION
+             ===================================================== -->
+        <section id="about" class="py-5 bg-cream-dark" style="padding-top: 6rem !important; padding-bottom: 6rem !important;">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <!-- Text -->
+                    <div class="col-12 col-lg-6 order-2 order-lg-1">
+                        <span class="label-caps text-mahogany d-block mb-3">Our Story</span>
+                        <h3 class="font-serif mb-4" style="font-size: clamp(2rem, 3.5vw, 2.75rem); line-height: 1.2;">
+                            Culinary Tradition Meets Modern Sophistication
+                        </h3>
+                        <p class="mb-4 text-secondary-emphasis fw-light" style="font-size: 1.1rem; line-height: 1.7;">
+                            Since its inception, The Reserve has remained committed to the art of the meal. We believe that fine dining is more than just nutrition; it's a sensory journey that honors the heritage of our ingredients while embracing modern culinary techniques.
+                        </p>
+                        <p class="text-secondary-emphasis fw-light" style="font-size: 1.1rem; line-height: 1.7;">
+                            Our kitchen is a sanctuary where locally sourced produce and traditional recipes are elevated by the precision of modern gastronomy. Every plate tells a story of the farmers, the seasons, and our unyielding pursuit of culinary excellence.
+                        </p>
+                    </div>
+
+                    <!-- Image -->
+                    <div class="col-12 col-lg-6 order-1 order-lg-2 position-relative">
+                        <div class="decorative-outline-box d-none d-md-block"></div>
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQf6OeZX7qgiMoE92n6jsLfQVkt_8JULQ_Rw9KXw5t4pJm6SCLZCq5-FI9AdOKLAABxwY_RIJvGO4IH5nEwUmvAixEDdchR1wPoja_rboGvR3zXnW-hpnUG-5tj4_rzgW1rnl-cWVI1ko5Q2rt8uKdTKJk_JuWaMAC0dMT8OTxWtUcb7UG1ntRm_LICoxYFRA2lK2Tc3IWDQp2Qv61w_cZ2TNXTfCNvijjeJtjh5V_dD_wQJhl97CBnhhlBhm_eHTf_JY2v0ZlxEQ"
+                             alt="The Reserve Kitchen" class="img-fluid w-100 shadow-lg"
+                             style="object-fit: cover; height: 480px; border-radius: 4px;">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             YOUR BOOKINGS (saved in the browser)
+             ===================================================== -->
+        <section class="py-5 bg-cream-lowest border-top border-bottom">
+            <div class="container text-center">
+                <div class="max-width-800">
+                    <span class="label-caps text-mahogany">Manage Reservations</span>
+                    <h3 class="font-serif mt-2 mb-3">Your Bookings</h3>
+                    <p class="text-muted mb-4 small">
+                        Any tables reserved from this browser are listed below. You can update or cancel bookings.
+                    </p>
+
+                    <!-- Shown when there are no bookings yet -->
+                    <div id="no-bookings" class="p-4 border border-dashed rounded text-muted">
+                        <i class="bi bi-calendar-event d-block mb-2 fs-2"></i>
+                        No current bookings registered in this session. Click "Book Now" in the header to lock in your seasonal table.
+                    </div>
+
+                    <!-- Booking cards get added here by JavaScript -->
+                    <div id="active-bookings-list" class="row justify-content-center g-3 d-none"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             CONTACT SECTION
+             ===================================================== -->
+        <section id="contact" class="py-5 section-spaced">
+            <div class="container py-4">
+
+                <div class="text-center mb-5 max-width-600">
+                    <h3 class="font-serif" style="font-size: clamp(2rem, 3.5vw, 2.75rem);">Inquiries &amp; Reservations</h3>
+                    <div class="divider-line"></div>
+                    <p class="text-muted fst-italic">We welcome your presence. Please allow 24 hours for a personal response.</p>
+                </div>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-8 col-lg-7">
+                        <form id="contactForm" class="mt-4">
+                            <!-- Name field -->
+                            <div class="mb-4">
+                                <input type="text" id="userName" class="form-control form-control-lg border-0 border-bottom" placeholder="Your name" required>
+                            </div>
+                            <!-- Email field -->
+                            <div class="mb-4">
+                                <input type="email" id="userEmail" class="form-control form-control-lg border-0 border-bottom" placeholder="Email address" required>
+                            </div>
+                            <!-- Message field -->
+                            <div class="mb-4">
+                                <textarea id="userMessage" class="form-control form-control-lg border-0 border-bottom" rows="5" placeholder="Your message" required></textarea>
+                            </div>
+                            <!-- Submit button -->
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-mahogany px-5 py-2">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================================
+         FOOTER
+         ========================================================= -->
+    <footer class="bg-dark text-white py-5 text-center">
+        <div class="container">
+            <p class="mb-2">&copy; <span id="current-year"></span> The Reserve. All rights reserved.</p>
+            <p class="small text-muted">Established 1984 | Fine Dining Excellence</p>
+        </div>
+    </footer>
+
+
+    <!-- =========================================================
+         BACK TO TOP BUTTON
+         ========================================================= -->
+    <button id="backToTopBtn" class="back-to-top">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+
+    <!-- =========================================================
+         MODAL: ITEM DETAILS
+         ========================================================= -->
+    <div class="modal fade" id="itemModal" tabindex="-1" aria-labelledby="itemModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title font-serif" id="itemModalLabel" style="font-size: 1.5rem;">Dish Blueprint</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-4">
+                        <!-- Image -->
+                        <div class="col-md-6">
+                            <img id="detailImage" src="" alt="" class="img-fluid rounded">
+                        </div>
+                        <!-- Content -->
+                        <div class="col-md-6">
+                            <h4 id="detailTitle" class="font-serif text-dark" style="font-size: 1.6rem;">Dish Title</h4>
+                            <p id="detailPrice" class="fs-5 text-mahogany fw-bold"></p>
+                            <p id="detailShort" class="text-muted"></p>
+                            <hr>
+                            <p id="detailLong" class="lh-lg"></p>
+                            <div class="mt-4">
+                                <button type="button" class="btn btn-mahogany me-2">Add to Cart</button>
+                                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =========================================================
+         MODAL: BOOKING
+         ========================================================= -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingModalLabel">Reserve Your Table</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="bookingForm">
+                        <div class="mb-3">
+                            <label for="bookingName" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="bookingName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="bookingEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingDate" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="bookingDate" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingTime" class="form-label">Time</label>
+                            <input type="time" class="form-control" id="bookingTime" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="bookingGuests" class="form-label">Number of Guests</label>
+                            <input type="number" class="form-control" id="bookingGuests" min="1" max="20" required>
+                        </div>
+                        <button type="submit" class="btn btn-mahogany w-100">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="DOM/Script/Script.js"></script>
+
+</body>
+</html>
